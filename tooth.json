@@ -8,7 +8,8 @@
         "description": "Provide BDS support for resource pack encryption",
         "tags": [
             "platform:levilamina",
-            "type:mod"
+            "type:mod",
+            "management"
         ],
         "avatar_url": ""
     },
